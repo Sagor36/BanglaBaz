@@ -1,0 +1,6 @@
+{
+  "name": "BanglaBaz — EBI by TMS 7.0",
+  "description": "BanglaBaz — HSC 2027 ও 2028 ব্যাচের জন্য EBI by TMS 7.0 বাংলা, ইংরেজি ও আইসিটি পূর্ণাঙ্গ অনলাইন কোর্স এবং ফ্রি বই প্যাকেজ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
